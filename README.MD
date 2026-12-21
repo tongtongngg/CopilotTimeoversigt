@@ -27,10 +27,10 @@ For at Copilot Agenten kan behandle din timeoversigt har den brug for to filer s
 Agenten bruger denne fil til at udføre alt beregning og formattering.
 
 Download RUNME.py her:
-### **2027 version **
+### 2027 version 
 > **[Download seneste version](https://github.com/tongtongngg/AOER-Work-Projects/releases/download/v1.0/RUNME_v3_2_2027.1.py)**
 
-### **2026 version **
+### 2026 version 
 > **[Download seneste version](https://github.com/tongtongngg/AOER-Work-Projects/releases/download/v1.0/RUNME_v3_2_2026.py)**
 
 ### **2. Rådata fra Fusion (CSV-format)**  
